@@ -24,9 +24,6 @@ Education
 * **B.A. in Business Administration**, Communication University of China, 2013 – 2017
   * National College Student Mathematics Competition, Second Prize
 
-* **High school**, Anqing No. 1 High School, Anhui, China, 2010 – 2013
-  * Provincial Second Prizes in the National High School Mathematics League and the High School Physics Competition
-
 Positions
 ======
 * **Postdoctoral Researcher**, RIKEN iTHEMS & AIP, Tokyo, Japan, 2026.02 – present
