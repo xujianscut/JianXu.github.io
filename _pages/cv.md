@@ -59,5 +59,6 @@ Skills
 
 Service
 ======
-* Reviewer for international ML conferences (ICML, NeurIPS, ICLR, AISTATS, AAAI)
+* Conference reviewer: ICML, NeurIPS, ICLR, AISTATS, UAI, AAAI, CVPR, ECCV, ACL, ICASSP
+* Journal reviewer: Transactions on Machine Learning Research (TMLR), IEEE Transactions on Signal Processing (TSP)
 * Co-author on collaborative projects across SCUT, RIKEN, and Columbia
