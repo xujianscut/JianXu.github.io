@@ -2,13 +2,11 @@
 @font-face{font-family:"Zen Kaku Gothic New";font-weight:400;font-display:swap;src:url(../fonts/ZenKakuGothicNew-400.woff2) format("woff2")}
 @font-face{font-family:"Zen Kaku Gothic New";font-weight:700;font-display:swap;src:url(../fonts/ZenKakuGothicNew-700.woff2) format("woff2")}
 
-/* Day, then night (system setting, or the sun on the home page) */
-:root{color-scheme:light;--bg:#fff;--ink:#0f2f50;--soft:#48627b;--rule:#c9dbe2;--field:#dcedf0;--red:#c93420;--sun:#e79a2e;--o1:#fff3cf;--o2:#f3b552;--deep:#0f2f50;--on:#f2f8fa;
---sky:linear-gradient(#8cc3d8,#cfe7ec 38%,#fbdccb 68%);--r0:#b3d5dd;--r1:#8bbccd;--r2:#5d9fbb;--r3:#3a7ea2;--r4:#1f5a83;--r5:#0f2f50}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0b1c2e;--ink:#e6f0f4;--soft:#a3bccb;--rule:#28445c;--field:#12304a;--red:#ff8a73;--sun:#f6ecd2;--o1:#fffdf4;--o2:#cfd9dd;--deep:#06121f;--on:#e6f0f4;
---sky:linear-gradient(#0a1a30,#173a59 45%,#41657f 72%);--r0:#3d6480;--r1:#2f5672;--r2:#234862;--r3:#183751;--r4:#0f263c;--r5:#06121f}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b1c2e;--ink:#e6f0f4;--soft:#a3bccb;--rule:#28445c;--field:#12304a;--red:#ff8a73;--sun:#f6ecd2;--o1:#fffdf4;--o2:#cfd9dd;--deep:#06121f;--on:#e6f0f4;
---sky:linear-gradient(#0a1a30,#173a59 45%,#41657f 72%);--r0:#3d6480;--r1:#2f5672;--r2:#234862;--r3:#183751;--r4:#0f263c;--r5:#06121f}}
+/* Day is the default for everyone; clicking the Bloch sphere shows dusk until the page is reloaded */
+:root{color-scheme:light;--bg:#fff;--ink:#12385c;--soft:#48627b;--rule:#c9dbe2;--field:#e6f3f5;--red:#c93420;--sun:#e79a2e;--o1:#fff6da;--o2:#f7c063;--deep:#1d5179;--on:#f7fbfc;
+--sky:linear-gradient(#a9d8e8,#e2f2f5 38%,#fdeadd 68%);--r0:#c5e1e7;--r1:#a3cedb;--r2:#7ab5cb;--r3:#5498b7;--r4:#357ba0;--r5:#1d5179}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1b3a55;--ink:#eef5f8;--soft:#bcd0dc;--rule:#3f627e;--field:#234a68;--red:#ffb09e;--sun:#f6ecd2;--o1:#fffdf4;--o2:#d9e2e5;--deep:#15304a;--on:#eef5f8;
+--sky:linear-gradient(#2a4f78,#5b84a6 45%,#c3a9b4 74%);--r0:#7f9db4;--r1:#66899f;--r2:#4d748f;--r3:#38607d;--r4:#274b68;--r5:#15304a}
 
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}

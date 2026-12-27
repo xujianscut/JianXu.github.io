@@ -6,7 +6,7 @@
 (() => {
   const hero = document.getElementById('hero'), cv = document.getElementById('range'), g = cv.getContext('2d');
   const note = hero.querySelector('.note');
-  const still = matchMedia('(prefers-reduced-motion: reduce)'), night = matchMedia('(prefers-color-scheme: dark)');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
   const M = 56, S2 = 1e-3, root = document.documentElement;
   // base height and amplitude as fractions of the hero's height; l is the length scale in the same unit
   const ridges = [[.585, .066, .30, 1], [.645, .058, .24, 1], [.71, .048, .17, 0], [.775, .042, .20, 0], [.84, .030, .26, 0], [.90, .013, .40, 0]]
@@ -107,9 +107,7 @@
 
   function theme() { const s = getComputedStyle(root); colours = ridges.map((_, i) => s.getPropertyValue('--r' + i).trim()); wake(); }
   function flip() {
-    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : night.matches;
-    root.dataset.theme = dark ? 'light' : 'dark';
-    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) { /* storage blocked: lasts for this page only */ }
+    if (root.dataset.theme) delete root.dataset.theme; else root.dataset.theme = 'dark';
     theme();
   }
   function size() {
@@ -128,7 +126,6 @@
   sun.addEventListener('click', flip);
   document.getElementById('add').addEventListener('click', () => pin(W * (.08 + .84 * Math.random()), H * (.5 + .32 * Math.random())));
   document.getElementById('clear').addEventListener('click', () => { for (const r of ridges) r.pins = []; wake(); });
-  night.addEventListener('change', theme);
   still.addEventListener('change', wake);
 
   ridges[2].pins = [{ x: .3, y: .7, to: .7 }, { x: .56, y: 1.5, to: 1.5 }];
