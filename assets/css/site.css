@@ -59,6 +59,8 @@ a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transpa
 .path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px clamp(20px,2.6vw,36px)}
 .path li{border-top:2px solid var(--ink);padding-top:14px}.path h3{font-size:18px;margin:4px 0 8px}.path p{margin-bottom:6px}
 
+.life{display:flex;gap:clamp(10px,1.4vw,18px)}.life figure{margin:0;flex:var(--r) 1 0}.life img{width:100%;aspect-ratio:var(--r);object-fit:cover;border-radius:6px}.life figcaption{margin-top:8px;font-size:15px;color:var(--soft)}
+
 .foot{background:var(--deep);color:var(--on)}.foot .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;padding-block:clamp(36px,5vw,64px)}
 .foot p{margin:0}.foot a{display:inline-block;padding:6px 0;margin-right:16px}.mail{grid-column:1/-1;font:700 clamp(26px,4vw,46px)/1.2 "Shippori Mincho",Georgia,serif}.small{grid-column:1/-1;font-size:14px;opacity:.75}
 
@@ -68,5 +70,5 @@ a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transpa
 .text>:is(h1,h2){font-size:26px;margin:1.6em 0 .5em}.text li{margin-bottom:.4em}.text pre,.text table{overflow-x:auto;display:block}
 
 @media(max-width:860px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:minmax(0,1fr)}.fig{order:-1;max-width:460px}}
-@media(max-width:640px){.papers,.full .paper,.about .wrap,.talk,.more,.foot .wrap{grid-template-columns:minmax(0,1fr)}.face{max-width:180px}.sun{right:9%;top:41%}.sun text{display:none}.path{grid-template-columns:minmax(0,1fr);gap:24px}.note{font-size:14px}}
+@media(max-width:640px){.life{flex-wrap:wrap}.life figure:first-child{flex-basis:100%}.papers,.full .paper,.about .wrap,.talk,.more,.foot .wrap{grid-template-columns:minmax(0,1fr)}.face{max-width:180px}.sun{right:9%;top:41%}.sun text{display:none}.path{grid-template-columns:minmax(0,1fr);gap:24px}.note{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

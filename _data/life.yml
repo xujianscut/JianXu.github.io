@@ -1,0 +1,17 @@
+# Photos in the "Life" section of the home page (files in images/life/). ratio = width / height.
+- file: sea.jpg
+  caption: "By the sea"
+  alt: "Jian Xu on a rocky beach under a cloudy evening sky"
+  ratio: 1.33
+- file: beijing.jpg
+  caption: "Sanlitun, Beijing"
+  alt: "Jian Xu on a tree-lined street in front of the Taikoo Li building"
+  ratio: 0.75
+- file: work.jpg
+  caption: "At work"
+  alt: "Jian Xu working on a laptop at a meeting table"
+  ratio: 0.75
+- file: conference.jpg
+  caption: "At a conference"
+  alt: "Jian Xu wearing a conference lanyard in a large hall"
+  ratio: 0.75

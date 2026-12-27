@@ -46,5 +46,14 @@ layout: default
       <li><p class="yr">{{ s.years }}</p><h3>{{ s.role }}</h3><p>{{ s.place }}</p><p class="by">{{ s.note }}</p></li>{% endfor %}
     </ol>
   </section>
+
+  <section class="talks">
+    <div class="wrap sec">
+      <h2>Life</h2>
+      <div class="life">{% for p in site.data.life %}
+        <figure style="--r:{{ p.ratio }}"><img src="{{ base_path }}/images/life/{{ p.file }}" alt="{{ p.alt }}" loading="lazy"><figcaption>{{ p.caption }}</figcaption></figure>{% endfor %}
+      </div>
+    </div>
+  </section>
 </main>
 <script src="{{ base_path }}/assets/js/range.js?v={{ site.time | date: '%s' }}" defer></script>
