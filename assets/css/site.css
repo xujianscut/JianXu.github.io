@@ -70,5 +70,5 @@ a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transpa
 .text>:is(h1,h2){font-size:26px;margin:1.6em 0 .5em}.text li{margin-bottom:.4em}.text pre,.text table{overflow-x:auto;display:block}
 
 @media(max-width:860px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:minmax(0,1fr)}.fig{order:-1;max-width:460px}}
-@media(max-width:640px){.life{flex-wrap:wrap}.life figure:first-child{flex-basis:100%}.papers,.full .paper,.about .wrap,.talk,.more,.foot .wrap{grid-template-columns:minmax(0,1fr)}.face{max-width:180px}.sun{right:9%;top:41%}.sun text{display:none}.path{grid-template-columns:minmax(0,1fr);gap:24px}.note{font-size:14px}}
+@media(max-width:640px){.life{flex-wrap:wrap}.life figure{flex:1 0 40%}.life figure:first-child{flex-basis:100%}.papers,.full .paper,.about .wrap,.talk,.more,.foot .wrap{grid-template-columns:minmax(0,1fr)}.face{max-width:180px}.sun{right:9%;top:41%}.sun text{display:none}.path{grid-template-columns:minmax(0,1fr);gap:24px}.note{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
