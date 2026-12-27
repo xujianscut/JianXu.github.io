@@ -56,6 +56,9 @@ Skills
 * **Bayesian machine learning** — Gaussian processes, Student-t processes, variational inference, diffusion-based inference
 * **Deep generative models** — denoising diffusion, normalizing flows, neural operators, stochastic processes
 * **Mathematical foundations** — stochastic differential equations, information geometry, natural gradients
+* **Quantum machine learning** — quantum kernels, parameterized quantum circuits, quantum generative models, tensor networks, quantum state tomography
+* **Quantum hardware** — experiments on 156-qubit IBM Quantum Heron processors (ibm_aachen, ibm_kawasaki, ibm_pittsburgh)
+* **Quantum software** — Qiskit, Qiskit Runtime, Qiskit Aer, PennyLane, TensorCircuit
 * **Programming** — Python (PyTorch, NumPy, SciPy, scikit-learn), MATLAB; familiar with HPC workflows (Singularity, SGE/UGE)
 
 Service
