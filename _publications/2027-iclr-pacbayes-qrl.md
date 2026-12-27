@@ -10,7 +10,7 @@ permalink: /publication/2027-iclr-pacbayes-qrl
 excerpt: 'ICLR 2027. A PAC-Bayesian bound for quantum policies and value functions whose complexity term is the Fisher effective dimension of the circuit, not its parameter count; at fixed parameter count it orders circuits by their train-test gap, also on IBM quantum hardware.'
 date: 2026-12-17
 venue: 'The Fifteenth International Conference on Learning Representations (ICLR 2027)'
-paperurl: 'https://arxiv.org/abs/2607.06230'
+paperurl: 'https://openreview.net/forum?id=z3s3MyZ0gz'
 codeurl: 'https://github.com/xujianscut/pacbayes-quantum-policies'
 citation: 'Xu, J., Zeng, D., Paisley, J. and Zhao, Q. (2027). Beyond Parameter Count: A PAC-Bayesian View of Fisher Complexity and Generalization in Quantum Policies and Value Functions. ICLR 2027.'
 ---
