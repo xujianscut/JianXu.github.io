@@ -33,9 +33,7 @@ Positions
   * Host: Prof. Qibin Zhao
   * Project: quantum machine learning, jointly led by RIKEN iTHEMS and RIKEN AIP
 
-* **Research Assistant**, South China University of Technology, 2023.12 – 2024.02
-  * NSFC proposal support · Topic: intelligent emergence mechanisms in generative AI
-  * Advisor: Prof. Delu Zeng
+* **Research Intern**, RIKEN AIP, Tokyo, Japan, 2025.07 – 2026.01
 
 Collaborations
 ======
