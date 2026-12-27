@@ -1,6 +1,10 @@
 ---
 title: "Sparse Variational Student-t Processes"
 collection: publications
+authors: "Jian Xu, Delu Zeng"
+venue_short: "AAAI 2024"
+thumb: svtp
+thumb_alt: "A robust regression curve that ignores four far outliers"
 category: conferences
 permalink: /publication/2024-aaai-svtp
 excerpt: 'Extends sparse inducing-point inference from GPs to Student-t Processes, giving robustness to outliers and heavy-tailed observations while preserving SVGP-level computational complexity.'

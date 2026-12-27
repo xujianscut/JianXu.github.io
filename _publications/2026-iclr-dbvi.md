@@ -1,6 +1,10 @@
 ---
 title: "Diffusion Bridge Variational Inference for Deep Gaussian Processes"
 collection: publications
+authors: "Jian Xu, Delu Zeng, Qibin Zhao, John Paisley"
+venue_short: "ICLR 2026"
+thumb: dbvi
+thumb_alt: "Diffusion bridge paths from two groups of starting points to one end point"
 category: conferences
 permalink: /publication/2026-iclr-dbvi
 excerpt: 'Doob-bridged variational inference for Deep GPs — score network is trained against the closed-form bridge marginal so the variational posterior interpolates between a data-anchored initial distribution and a fixed terminal noise.'

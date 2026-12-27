@@ -1,6 +1,10 @@
 ---
 title: "Neural Operator Variational Inference Based on Regularized Stein Discrepancy for Deep Gaussian Processes"
 collection: publications
+authors: "Jian Xu, Shian Du, Junmei Yang, Qianli Ma, Delu Zeng"
+venue_short: "IEEE TNNLS 2025"
+thumb: novi
+thumb_alt: "Gaussian noise samples carried to a curved, non-Gaussian distribution"
 category: manuscripts
 permalink: /publication/2024-tnnls-novi
 excerpt: 'Replaces the mean-field Gaussian posterior over inducing variables in a Deep GP with a neural-network generator trained via a regularized Stein discrepancy — a neural operator that maps noise to inducing-variable samples.'

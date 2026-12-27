@@ -1,6 +1,10 @@
 ---
 title: "Fully Bayesian Differential Gaussian Processes through Stochastic Differential Equations"
 collection: publications
+authors: "Jian Xu, Zhiqi Lin, Min Chen, Junmei Yang, Delu Zeng, John Paisley"
+venue_short: "Knowledge-Based Systems 2025"
+thumb: fbdiffgp
+thumb_alt: "A function whose length scale shrinks from left to right, with its uncertainty band"
 category: manuscripts
 permalink: /publication/2025-kbs-fb-diffgp
 excerpt: 'Latent-state SDE driven by a sparse GP, where the GP kernel length scales themselves evolve via a second SDE — a fully Bayesian treatment of kernel hyperparameters instead of point estimation.'

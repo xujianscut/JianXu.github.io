@@ -1,6 +1,11 @@
 ---
 title: "Sparse Inducing Points in Deep Gaussian Processes: Enhancing Modeling with Denoising Diffusion Variational Inference"
 collection: publications
+authors: "Jian Xu, Delu Zeng, John Paisley"
+venue_short: "ICML 2024"
+award: "Oral, top 1%"
+thumb: ddvi
+thumb_alt: "Reverse diffusion paths splitting from one Gaussian into two modes"
 category: conferences
 permalink: /publication/2024-icml-ddvi
 excerpt: 'ICML 2024 (Oral). DDVI replaces the mean-field Gaussian posterior over inducing variables with the terminal of a reverse-time VP-SDE driven by a learned score network, jointly trained with denoising score matching.'

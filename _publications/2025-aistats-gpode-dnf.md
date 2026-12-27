@@ -1,6 +1,10 @@
 ---
 title: "Bayesian Gaussian Process ODEs via Double Normalizing Flows"
 collection: publications
+authors: "Jian Xu, Shian Du, Junmei Yang, Xinghao Ding, Delu Zeng, John Paisley"
+venue_short: "AISTATS 2025"
+thumb: gpode
+thumb_alt: "Trajectories in a vector field settling onto a limit cycle"
 category: conferences
 permalink: /publication/2025-aistats-gpode-dnf
 excerpt: 'Two normalizing flows for Bayesian GP-ODEs: one reparameterises the ODE vector field into a data-driven prior, the other relaxes the mean-field assumption on the inducing-variable posterior. Improves accuracy and uncertainty on dynamical systems and CMU MoCap.'

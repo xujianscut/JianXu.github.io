@@ -1,31 +1,37 @@
 ---
 layout: compress
 ---
-
 {% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+<html lang="{{ site.locale | slice: 0,2 }}">
   <head>
-    {% include head.html %}
-    {% include head/custom.html %}
+    <meta charset="utf-8">
+    {% include seo.html %}
+    {% unless page.excerpt %}<meta name="description" content="{{ site.description }}">{% endunless %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="alternate" type="application/atom+xml" href="{{ base_path }}/feed.xml" title="{{ site.title }} feed">
+    <link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/icon-sun.svg">
+    <link rel="apple-touch-icon" href="{{ base_path }}/images/apple-touch-icon-180x180.png">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ base_path }}/assets/fonts/ShipporiMincho-700.woff2">
+    <link rel="stylesheet" href="{{ base_path }}/assets/css/site.css">
+    <script>try{var t=localStorage.getItem("theme");if(t=="dark"||t=="light")document.documentElement.dataset.theme=t}catch(e){}</script>
   </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
+  <body{% if page.layout == "home" %} class="home"{% endif %}>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <nav class="wrap" aria-label="Main">
+        <a class="me" href="{{ base_path }}/">{{ site.name }}</a>
+        {% for link in site.data.navigation.main %}<a href="{% unless link.url contains 'http' %}{{ base_path }}{% endunless %}{{ link.url }}"{% if link.url == page.url %} aria-current="page"{% endif %}>{{ link.title }}</a>{% endfor %}
+      </nav>
+    </header>
     {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
+    <footer class="foot">
+      <div class="wrap">
+        <p class="mail"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+        <p>{{ site.author.employer }}<br>{{ site.author.location }}</p>
+        <p>{% include profile-links.html %}</p>
+        <p class="small">&copy; {{ site.time | date: '%Y' }} {{ site.name }}. Updated {{ site.time | date: '%-d %B %Y' }}. Built with Jekyll.</p>
+      </div>
+    </footer>
   </body>
 </html>

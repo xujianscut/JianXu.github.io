@@ -2,21 +2,20 @@
 layout: archive
 title: "CV"
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
 
 {% include base_path %}
 
-📄 **[Download CV (PDF)](/files/cv_jianxu.pdf)**
+<p class="links"><a href="{{ base_path }}/files/cv_jianxu.pdf">Download CV (PDF)</a></p>
 
 Education
 ======
 * **Ph.D. in Computational Mathematics & Electronic Information**, South China University of Technology, 2020 – 2025
   * Advisor: Prof. Delu Zeng
   * CSC-sponsored visiting Ph.D. student at RIKEN AIP, Japan, under Prof. Qibin Zhao
-  * First-author papers at **ICML 2024 (Oral, Top 1%)**, **ICLR 2026**, **AAAI 2024**, **AISTATS 2025**, **IEEE TNNLS**, and **KBS**
+  * First-author papers at **ICML 2024 (Oral, Top 1%)**, **ICLR 2026**, **AAAI 2024**, **AISTATS 2025**, **UAI 2025**, **IEEE TNNLS**, and **KBS**
 
 * **M.Sc. in Basic Mathematics**, South China University of Technology, 2018 – 2020
   * Advisor: Assoc. Prof. Bingsheng Lin
@@ -25,9 +24,11 @@ Education
 * **B.A. in Business Administration**, Communication University of China, 2013 – 2017
   * National College Student Mathematics Competition, Second Prize
 
+* **High school**, Anqing No. 1 High School, Anhui, China, 2010 – 2013
+
 Positions
 ======
-* **Postdoctoral Researcher**, RIKEN iTHEMS & AIP, Tokyo, Japan, 2025 – present
+* **Postdoctoral Researcher**, RIKEN iTHEMS & AIP, Tokyo, Japan, 2026.02 – present
   * Host: Prof. Qibin Zhao
   * Project: quantum machine learning, jointly led by RIKEN iTHEMS and RIKEN AIP
 
@@ -43,7 +44,10 @@ Collaborations
 Publications
 ======
 {% for post in site.publications reversed %}
-  {% include archive-single-cv.html %}
+* {{ post.citation }} [Link]({{ post.paperurl }})
+{% endfor %}
+{% for p in site.data.more_papers %}
+* {{ p.authors }}. {{ p.title }}. {{ p.venue }}. [Link]({{ p.url }})
 {% endfor %}
 
 Skills

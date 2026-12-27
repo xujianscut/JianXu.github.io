@@ -1,0 +1,12 @@
+{% include base_path %}
+{% assign p = include.paper %}
+<article class="paper">
+  {% if p.thumb %}<a class="pic" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}/images/pub/{{ p.thumb }}.svg" alt="" width="320" height="220" loading="lazy"></a>{% endif %}
+  <div>
+    <p class="venue">{{ p.venue_short | default: p.venue }}{% if p.award %} <b>{{ p.award }}</b>{% endif %}</p>
+    <h3><a href="{{ base_path }}{{ p.url }}">{{ p.title }}</a></h3>
+    {% if p.authors %}<p class="by">{{ p.authors | replace: "Jian Xu", "<strong>Jian Xu</strong>" }}</p>{% endif %}
+    {% if include.abstract %}<p>{{ p.excerpt | strip_html }}</p>{% endif %}
+    <p class="links">{% if p.paperurl %}<a href="{{ p.paperurl }}">Paper</a> {% endif %}{% if p.codeurl %}<a href="{{ p.codeurl }}">Code</a>{% endif %}</p>
+  </div>
+</article>

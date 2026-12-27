@@ -1,6 +1,10 @@
 ---
 title: "Beyond Parameter Count: A PAC-Bayesian View of Fisher Complexity and Generalization in Quantum Policies and Value Functions"
 collection: publications
+authors: "Jian Xu, Delu Zeng, John Paisley, Qibin Zhao"
+venue_short: "ICLR 2027"
+thumb: pacbayes
+thumb_alt: "Two quantum circuits with the same rotations and different entangling gates"
 category: conferences
 permalink: /publication/2027-iclr-pacbayes-qrl
 excerpt: 'ICLR 2027. A PAC-Bayesian bound for quantum policies and value functions whose complexity term is the Fisher effective dimension of the circuit, not its parameter count; at fixed parameter count it orders circuits by their train-test gap, also on IBM quantum hardware.'

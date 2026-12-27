@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Jian Xu / Ph.D"
+title                    : "Jian Xu"
 title_separator          : "-"
 name                     : &name "Jian Xu"
 description              : &description "Postdoctoral researcher at RIKEN iTHEMS & AIP. Probabilistic machine learning, Bayesian deep learning, Gaussian processes, variational inference, diffusion models, quantum ML."
@@ -30,10 +30,10 @@ author:
   name             : "Jian Xu"
   pronouns         : "he"  
   #bio              : "Short biography for the left-hand sidebar"
-  location         : "Guangzhou/ Tokyo"
-  employer         : "SCUT/ RIKEN"
+  location         : "Nihonbashi, Tokyo, Japan"
+  employer         : "RIKEN iTHEMS and RIKEN AIP"
   uri              : # URL
-  email            : "2713091379@qq.com" 
+  email            : "jian.xu@riken.jp"
 
   # Academic websites
   academia         : # URL

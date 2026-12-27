@@ -1,0 +1,7 @@
+{% include base_path %}{% assign t = include.talk %}
+<article class="talk">
+  <p class="yr">{{ t.date | date: "%-d %b %Y" }}</p>
+  <div><h3><a href="{{ base_path }}{{ t.url }}">{{ t.title }}</a></h3>
+  <p>{{ t.venue }}, {{ t.location }}</p>
+  {% if t.talk_url %}<p class="links"><a href="{{ t.talk_url }}">Event page</a></p>{% endif %}</div>
+</article>

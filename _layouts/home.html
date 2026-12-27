@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% include base_path %}
+<main id="main">
+  <section class="hero" id="hero">
+    <button class="sun" id="sun" type="button" aria-label="Switch between day and night"></button>
+    <canvas id="range" aria-hidden="true"></canvas>
+    <div class="wrap words">
+      <h1>{{ site.name }}</h1>
+      <p>{{ page.tagline }}</p>
+    </div>
+    <div class="wrap note">
+      <p>Each ridge is a random draw from a Gaussian process. Click one to pin a data point, and the ridge bends to pass through it.</p>
+      <p><button type="button" id="add">Pin a point</button> <button type="button" id="clear">Clear</button></p>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <img class="face" src="{{ base_path }}/images/{{ site.author.avatar }}" alt="Portrait of {{ site.name }}" width="562" height="800">
+      <div class="bio">{{ content }}</div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="papers">
+    <h2>Papers</h2>
+    <div class="papers">{% for post in site.publications reversed %}{% include paper.html paper=post %}{% endfor %}</div>
+  </section>
+
+  <section class="talks">
+    <div class="wrap sec">
+      <h2>Talks</h2>
+      {% for t in site.talks reversed limit:3 %}{% include talk.html talk=t %}{% endfor %}
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <h2>Education and positions</h2>
+    <ol class="path">{% for s in site.data.timeline %}
+      <li><p class="yr">{{ s.years }}</p><h3>{{ s.role }}</h3><p>{{ s.place }}</p><p class="by">{{ s.note }}</p></li>{% endfor %}
+    </ol>
+  </section>
+</main>
+<script src="{{ base_path }}/assets/js/range.js" defer></script>

@@ -1,6 +1,10 @@
 ---
 title: "Sparse Variational Student-t Processes for Heavy-Tailed Modeling"
 collection: publications
+authors: "Jian Xu, Delu Zeng, John Paisley"
+venue_short: "IEEE TNNLS 2026"
+thumb: svtp-heavy
+thumb_alt: "A heavy-tailed Student-t density against a Gaussian, with outliers in the tails"
 category: manuscripts
 permalink: /publication/2026-tnnls-svtp-heavy
 excerpt: 'Journal extension of the AAAI 2024 SVTP paper. Closed-form Fisher information matrix for the multivariate Student-t variational distribution via the "beta link", enabling tractable natural-gradient optimisation at scale.'
