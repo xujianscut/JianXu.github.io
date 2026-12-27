@@ -1,4 +1,8 @@
 # Co-authored papers listed below the illustrated ones on the Papers and CV pages, newest first.
+- title: "When Does Multimodality Help Time-Series Event Prediction? A Same-Modality Control"
+  authors: "Daixuan Wu, Jian Xu, Xiaorui Shao"
+  venue: "AAAI 2027"
+  url: "https://github.com/xujianscut/mm-ts-event-control"
 - title: "Adaptive Momentum Langevin Dynamics for Efficient Posterior Sampling"
   authors: "Zhengbo Li, Jian Xu, Dingtao Peng, Shuang Hu"
   venue: "Entropy 28(8), 854, 2026"
