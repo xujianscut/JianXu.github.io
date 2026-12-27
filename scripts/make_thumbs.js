@@ -23,7 +23,7 @@ const save=(n,bg,b)=>fs.writeFileSync(out+n+'.svg',`<svg xmlns="http://www.w3.or
 { let b='';const n=90;
   range(26,k=>{const y0=[70,150][k%2]+N()*9,w=[0];for(let i=1;i<=n;i++)w.push(w[i-1]+N());
     b+=line(range(n+1,i=>{const t=i/n;return[24+272*t,y0*(1-t)+110*t+5.2*(w[i]-t*w[n])]}),k%2?C.deep:C.mid,1.3,.6)+dot(24,y0,2.6,C.ink)});
-  save('dbvi',C.sky,b+dot(296,110,8,C.red)); }
+  save('dbvi',C.sky,b+dot(296,110,7,C.ink)); }
 
 // Student-t against Gaussian: the heavy tail still covers the outliers
 { const X=x=>160+x*25,Y=(d,k)=>182-d*k,xs=range(161,i=>-6.4+i*.08);

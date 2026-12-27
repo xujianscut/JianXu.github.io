@@ -4,14 +4,19 @@ layout: default
 {% include base_path %}
 <main id="main">
   <section class="hero" id="hero">
-    <button class="sun" id="sun" type="button" aria-label="Switch between day and night"></button>
+    <button class="sun" id="sun" type="button" aria-label="Switch between day and night"><svg viewBox="-50 -50 100 100" aria-hidden="true">
+      <defs><radialGradient id="orb" cx="36%" cy="30%" r="78%"><stop offset="0" class="o1"/><stop offset="1" class="o2"/></radialGradient></defs>
+      <circle r="50" fill="url(#orb)"/>
+      <g class="wire"><path d="M-50 0A50 15 0 0 1 50 0" stroke-dasharray="3 3"/><path d="M-50 0A50 15 0 0 0 50 0"/><ellipse rx="19" ry="50"/><path d="M0 -50V50" stroke-dasharray="3 3"/></g>
+      <path class="state" id="state" d="M0 0L30 -30"/><circle class="tip" id="tip" cx="30" cy="-30" r="4"/><circle class="tip" r="2"/>
+      <text y="-57">|0⟩</text><text y="68">|1⟩</text></svg></button>
     <canvas id="range" aria-hidden="true"></canvas>
     <div class="wrap words">
       <h1>{{ site.name }}</h1>
       <p>{{ page.tagline }}</p>
     </div>
     <div class="wrap note">
-      <p>Each ridge is a random draw from a Gaussian process. Click one to pin a data point, and the ridge bends to pass through it.</p>
+      <p>Each ridge is a random draw from a Gaussian process. Click one to pin a data point, and the ridge bends to pass through it. The Bloch sphere switches day and night.</p>
       <p><button type="button" id="add">Pin a point</button> <button type="button" id="clear">Clear</button></p>
     </div>
   </section>
@@ -42,4 +47,4 @@ layout: default
     </ol>
   </section>
 </main>
-<script src="{{ base_path }}/assets/js/range.js" defer></script>
+<script src="{{ base_path }}/assets/js/range.js?v={{ site.time | date: '%s' }}" defer></script>

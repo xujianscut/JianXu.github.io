@@ -47,7 +47,15 @@
   const value = (r, x) => cross(r, x).reduce((s, v, i) => s + v * r.al[i], prior(r, x * asp));
   const toY = (r, f) => (r.base - r.amp * f) * H, toF = (r, y) => (r.base - y / H) / r.amp;
 
+  // State vector on the Bloch sphere, precessing about the vertical axis
+  const state = document.getElementById('state'), tip = document.getElementById('tip');
+  function spin() {
+    const th = .95, ph = 1.1 + t * 3, x = 46 * Math.sin(th) * Math.sin(ph), y = -46 * Math.cos(th) * .954 + 46 * Math.sin(th) * Math.cos(ph) * .3;
+    state.setAttribute('d', `M0 0L${x.toFixed(2)} ${y.toFixed(2)}`); tip.setAttribute('cx', x.toFixed(2)); tip.setAttribute('cy', y.toFixed(2));
+  }
+
   function draw() {
+    spin();
     g.clearRect(0, 0, W, H);
     ridges.forEach((r, i) => {
       solve(r);
@@ -66,7 +74,7 @@
       g.fillStyle = colours[i]; g.fill(hill);
       g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = 1.2; g.stroke(line);
       for (const p of r.pins) {
-        g.beginPath(); g.arc(p.x * W, toY(r, p.y), 6.5, 0, 7); g.fillStyle = '#e2432d'; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 2; g.stroke();
+        g.beginPath(); g.arc(p.x * W, toY(r, p.y), 6.5, 0, 7); g.fillStyle = '#f0a02c'; g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 2; g.stroke();
       }
     });
   }
